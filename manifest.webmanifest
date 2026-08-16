@@ -1,0 +1,27 @@
+{
+  "name": "Платформа Аврора",
+  "short_name": "Аврора",
+  "description": "Платформа для рекламных агентств и in-house маркетинга. Прикладная математика и AI в одной системе.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#363682",
+  "lang": "ru-RU",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

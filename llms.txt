@@ -1,0 +1,32 @@
+# Aurora Platform – Платформа Аврора
+
+> Профессиональные программы для маркетинга и рекламы. Каждая решает одну задачу – на уровне эксперта высокого класса: эконометрика, исследования аудитории, креатив, юридическая проверка, аналитика.
+
+Разработчик: ООО «Платформа Аврора». Каталог Aurora AI для маркетинга – каждая программа решает свою задачу самостоятельно. Работаем с агентствами и брендами в FMCG, фарме и ритейле.
+
+## Продукты
+
+- [MMM Optimizer](https://auroraai.pro/optimizer): План аллокации медиабюджета с обоснованием
+- [Legal Center](https://auroraai.pro/legal): AI-юрист: реклама, договоры, претензии, кадры и налоги
+- [Smart Analytica](https://auroraai.pro/analytica): Аналитический отчёт с выводами из ваших материалов
+- [Creative Center](https://auroraai.pro/creative-center): Генерация креативных концепций под бриф
+- [Synthetic Research](https://auroraai.pro/research): Синтетические исследования аудитории
+
+## Развёрнутые страницы программ
+
+- [MMM Optimizer](https://auroraai.pro/mmm): байесовская модель отдачи каналов на ваших данных, план распределения бюджета с суммами и обоснованием
+- [Smart Analytica](https://auroraai.pro/media-analytics): разбор презентаций и выгрузок, заголовки-выводы, рекомендации с приоритетами; числа извлекает код, а не языковая модель
+- [Legal Center](https://auroraai.pro/legal-check): проверка рекламных материалов и договоров со ссылкой на норму в каждом замечании, шесть юридических кабинетов
+- [Creative Center](https://auroraai.pro/creative): креативный контур из шести кабинетов – стратегия, идея, тексты, визуальные концепции, проверка рекламы до выпуска
+- [Synthetic Research](https://auroraai.pro/synthetic-research): качественные исследования на синтетических респондентах, десять типов исследований, индекс достоверности в каждом отчёте
+
+## Ключевые страницы
+
+- [Методология](https://auroraai.pro/methodology): байесовское Media Mix Modeling, паспорт методологии с типом модели, контрольной суммой файла расчёта и диагностикой
+- [О компании](https://auroraai.pro/about)
+- [Контакты](https://auroraai.pro/contacts)
+- [Демо](https://auroraai.pro/demo)
+
+## English
+
+- Professional programs for marketing and advertising – each solves one specific task on its own. Aurora AI catalogue spans analytics, legal, research, creative, and media planning. English site: https://auroraai.pro/en
